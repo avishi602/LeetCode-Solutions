@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797540545118,
+  "updatedAt": 1797540845069,
   "devices": {
     "432a99d4-d424-42e2-aa01-e8c99fde5ff4": {
-      "lastSeen": 1797540544607
+      "lastSeen": 1797540844604
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1797540544607
+      "at": 1797540844604
     }
   },
   "achievements": {
